@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "842512781175",
+    "project_id": "office-buffet-2d070",
+    "storage_bucket": "office-buffet-2d070.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842512781175:android:418c3f5f45b61d5b77db72",
+        "android_client_info": {
+          "package_name": "com.mycompany.office_buffet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKa8Y1VAXGEQLENOQ4k65LnoIp3kAkANg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
